@@ -1,0 +1,29 @@
+{
+  "name": "testausbanking",
+  "author": "Hessu hopo himself",
+  "license": "Send 1000 euros if you use this software commercially",
+  "version": "1.0.0",
+  "main": "src/cli.ts",
+  "scripts": {
+    "start": "tsx src/cli.ts",
+    "auth": "tsx src/cli.ts --auth"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "commander": "^14.0.2",
+    "dotenv": "^16.4.5",
+    "jwa": "^2.0.0",
+    "mongodb": "^5.9.0",
+    "node-fetch": "^2.6.1",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "@types/node-fetch": "^2.6.13",
+    "@types/prompts": "^2.4.9",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

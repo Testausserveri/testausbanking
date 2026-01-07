@@ -1,0 +1,9 @@
+{
+  "keyPath": "your-app-id.pem",
+  "applicationId": "your-app-id",
+  "redirectUrl": "https://your-redirect-url/auth_redirect",
+  "psuIpAddress": "10.10.10.10",
+  "psuUserAgent": "Some useful name",
+  "mongoUri": "mongodb://localhost:27017",
+  "mongoDbName": "testausbanking"
+}

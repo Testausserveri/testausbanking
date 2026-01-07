@@ -1,0 +1,6 @@
+*.pem
+access.json
+config.json
+node_modules
+.env
+.cursorignore
